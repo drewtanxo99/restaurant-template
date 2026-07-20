@@ -5,26 +5,26 @@
    ============================================================ */
 
 export const business = {
-  name: "Sizzling Fire Restaurant and Bar",
-  tagline: "Flavors that stay",
-  overlineLeft: "Serving Khorsane Chowk",
-  overlineRight: "Est. 2019",
-  intro:
-    "Sizzling Fire brings live-grill energy to Khorsane Chowk. Sizzling platters, slow-smoked specials, and a bar that keeps the evening going.",
-  story:
-    "What started as a single grill stand has grown into Dharan's go-to spot for evenings out. We cook over open flame, season the way our grandmothers did, and pour generously. Every table here has a story — pull up a chair and start yours.",
-  storyExtended:
-    "Our kitchen runs on three things: fire, patience, and good company. The grill never really goes cold — it's been lit every evening since we opened, and the char on every plate is proof of that. We source what we can locally, keep the menu honest, and let the smoke do most of the talking. Whether you're here for a quiet dinner or a long night with friends, the table is yours for as long as you want it.",
-  phone: "9819357228",
-  whatsappMessage: "Hi! I'd like to know more about Sizzling Fire Restaurant and Bar.",
-  address: "M99V+43C, Khorsane Chowk, Dharan",
-  mapEmbedUrl: "https://www.google.com/maps?q=Dharan&output=embed",
-  hours: "12:00 PM – 10:30 PM, all week",
-  hoursDetailed: [
-    { day: "Monday – Thursday", time: "12:00 PM – 10:00 PM" },
-    { day: "Friday – Saturday", time: "12:00 PM – 11:30 PM" },
-    { day: "Sunday", time: "1:00 PM – 10:00 PM" },
-  ],
+  name: "Demo Restaurant",
+tagline: "Your restaurant, online.",
+overlineLeft: "Dharan, Nepal",
+overlineRight: "Your City Here",
+intro:
+  "This is a demo site — showing what your restaurant could look like online. Everything here can be customized: your name, photos, signature dishes, hours, and contact details.",
+story:
+  "Imagine your restaurant's story here. We'd write this to match your voice — whether that's a family kitchen, a live grill, a bar-and-diner, or anything in between.",
+storyExtended:
+  "A second paragraph about your restaurant goes here. This section can talk about your kitchen, your team, your regulars — whatever makes your place worth coming back to.",
+phone: "9800000000",
+whatsappMessage: "Hi! I'd like to know more about your restaurant.",
+address: "Your Address, Dharan",
+mapEmbedUrl: "https://www.google.com/maps?q=Dharan&output=embed",
+hours: "Open daily — hours vary",
+hoursDetailed: [
+  { day: "Monday – Thursday", time: "12:00 PM – 10:00 PM" },
+  { day: "Friday – Saturday", time: "12:00 PM – 11:30 PM" },
+  { day: "Sunday", time: "1:00 PM – 10:00 PM" },
+],
 };
 
 export const hero = {
